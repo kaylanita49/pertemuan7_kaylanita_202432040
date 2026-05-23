@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UTS Pemrograman Web - Kaylanita Aldesi</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+    <header>
+        <h1>Kay’s Bloom Florist</h1>
+        <p>Bringing nature's elegance into your space with our curated fresh blooms</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">Our Story</a></li>
+            <li><a href="layanan.html">Collections</a></li>
+            <li><a href="contact.html">Get in Touch</a></li>
+        </ul>
+    </nav>
+
+    <div class="form-container">
+        <h3>Flower Order Form</h3>
+        <p>Silakan isi detail pesanan bunga Anda:</p>
+            <form action="#">
+                <label for="nama">Nama Pemesan</label>
+                <input type="text" id="nama" name="nama" placeholder="Nama lengkap anda...">
+
+                <label for="bunga">Pilih Jenis Bunga</label>
+                <select id="bunga" name="bunga" style="width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #ffd1dc; margin-bottom: 15px;">
+                    <option value="mawar">Maroon Roses Bouquet</option>
+                    <option value="lily">Sweet Pink Lilies</option>
+                    <option value="tulip"> </option>
+                </select>
+
+                <label for="pesan">Pesan di Kartu Ucapan</label>
+                <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis ucapan manis anda di sini..."></textarea>
+
+                <button type="submit">Pesan Sekarang</button>
+            </form>
+
+        <aside class="sidebar">
+            <h3>Florist's Pick</h3>
+                    <div class="flower-gallery">
+                        <div class="image-box">
+                            <img src="bunga1.jpg" alt="Maroon Roses">
+                            <p>Maroon Roses</p>
+                        </div>
+                        <div class="image-box">
+                            <img src="bunga2.jpg" alt="Pink Lily">
+                            <p>Pink Lily</p>
+                        </div>
+                        
+                        <!-- Gambar 3 -->
+                        <div class="image-box">
+                            <img src="bunga3.jpg" alt="White Tulip">
+                            <p>White Tulip</p>
+                        </div>
+                    </div>
+                <p style="font-size: 0.8rem; font-style: italic; margin-top: 5px;">"Adorn your world with the beauty of our finest selection of flowers."</p>
+
+                <hr style="margin: 20px 0; border: 0.5px solid #ffd1dc;">
+
+                <h3>Business Hours</h3>
+                <p style="font-size: 0.9rem;">Mon - Fri: 08:00 - 20:00</p>
+                <p style="font-size: 0.9rem;">Sat: 09:00 - 17:00</p>
+                <p style="font-size: 0.9rem; color: #800000; font-weight: bold;">Sun: Closed</p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Create by Kaylanita Aldesi - 202432040</p>
+    </footer>
+
+    <script src="js1.js"></script>
+</body>
+</html>
